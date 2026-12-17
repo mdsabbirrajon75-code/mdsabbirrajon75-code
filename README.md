@@ -51,6 +51,14 @@ These are learning projects, not claims of production-ready software. I'll add i
 - Explore systems programming with Rust.
 - Learn to use AI development tools responsibly and effectively.
 
+## App Releases
+
+Browse and download my published apps from one place:
+
+**[Open App Releases Portal](https://mdsabbirrajon75-code.github.io/app-releases/)**
+
+New public repositories appear automatically after their first GitHub Release is published.
+
 ## GitHub Activity
 
 Explore my repositories and follow my progress:
