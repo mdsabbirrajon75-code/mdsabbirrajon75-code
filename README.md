@@ -1,25 +1,66 @@
+<!--
+  GitHub Profile README
+  Focused on real interests, learning progress, and experiments.
+-->
+
+<div align="center">
+
 # Hi, I'm Mushfiqur
 
-I'm an aspiring developer interested in building practical software and exploring how modern technology can solve everyday problems.
+### Aspiring Software Developer
 
-## About me
-- Exploring web development and software engineering.
-- Learning and experimenting with **Rust** and **Flutter/Dart**.
-- Interested in AI-assisted development, games, and lightweight applications.
-- Focused on learning by building and improving projects step by step.
+Exploring **AI-assisted development**, **web technologies**, and **systems programming** — learning by building practical projects.
 
-## Projects and experiments
-- **Microtaskpro** — an early-stage concept for a task-based platform with user balances and withdrawal requests.
-- **Space Shooter** — a game prototype explored with Google AI Studio.
-- **RustOS** — an experimental operating-system learning project focused on Rust and x86_64 concepts.
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/mdsabbirrajon75-code)
 
-These are learning projects and experiments; availability and development status may change as I continue working on them.
+</div>
 
-## Current learning goals
-- Strengthen programming fundamentals.
-- Improve web application development skills.
-- Learn systems programming with Rust.
-- Build and document small, useful projects.
+---
 
-## Connect
-You can follow my work here on GitHub as I learn, build, and share new experiments.
+## About
+
+- I'm an aspiring developer building my foundation in software engineering.
+- I'm exploring web development, Rust, and Flutter/Dart.
+- I'm interested in AI-assisted tools, game prototypes, and lightweight software.
+- I value practical learning, clear documentation, and steady improvement.
+
+## Areas I'm Exploring
+
+<p>
+  <img src="https://img.shields.io/badge/Rust-Exploring-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust — exploring" />
+  <img src="https://img.shields.io/badge/Flutter%20%2F%20Dart-Learning-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter and Dart — learning" />
+  <img src="https://img.shields.io/badge/Web%20Development-Learning-E34F26?style=flat-square&logo=html5&logoColor=white" alt="Web development — learning" />
+  <img src="https://img.shields.io/badge/AI%20Tools-Exploring-412991?style=flat-square&logo=openai&logoColor=white" alt="AI tools — exploring" />
+</p>
+
+## Projects & Experiments
+
+| Project | What it is | Stage |
+|---|---|---|
+| **Microtaskpro** | An early concept for a task-based platform with user balances and withdrawal requests. | Concept / in progress |
+| **Space Shooter** | A game prototype explored with Google AI Studio. | Experiment |
+| **RustOS** | An operating-system learning project exploring Rust and x86_64 concepts. | Experimental |
+
+These are learning projects, not claims of production-ready software. I'll add individual repository links as the source code is published.
+
+## Current Goals
+
+- Strengthen programming fundamentals and problem-solving.
+- Build and document small, useful applications.
+- Develop practical web development skills.
+- Explore systems programming with Rust.
+- Learn to use AI development tools responsibly and effectively.
+
+## GitHub Activity
+
+Explore my repositories and follow my progress:
+
+**[github.com/mdsabbirrajon75-code](https://github.com/mdsabbirrajon75-code)**
+
+---
+
+<div align="center">
+
+*Learning continuously. Building thoughtfully. Improving one project at a time.*
+
+</div>
