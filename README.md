@@ -33,16 +33,6 @@ Exploring **AI-assisted development**, **web technologies**, and **systems progr
   <img src="https://img.shields.io/badge/AI%20Tools-Exploring-412991?style=flat-square&logo=openai&logoColor=white" alt="AI tools — exploring" />
 </p>
 
-## Projects & Experiments
-
-| Project | What it is | Stage |
-|---|---|---|
-| **Microtaskpro** | An early concept for a task-based platform with user balances and withdrawal requests. | Concept / in progress |
-| **Space Shooter** | A game prototype explored with Google AI Studio. | Experiment |
-| **RustOS** | An operating-system learning project exploring Rust and x86_64 concepts. | Experimental |
-
-These are learning projects, not claims of production-ready software. I'll add individual repository links as the source code is published.
-
 ## Current Goals
 
 - Strengthen programming fundamentals and problem-solving.
