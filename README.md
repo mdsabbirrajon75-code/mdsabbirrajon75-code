@@ -62,19 +62,3 @@ Explore my repositories and follow my progress:
 *Learning continuously. Building thoughtfully. Improving one project at a time.*
 
 </div>
-## Open-Source Project: Super Brave
-
-I'm developing **Super Brave**, an Android project that aims to combine the genuine Brave Browser with the genuine Termux terminal and Linux environment in one app.
-
-**Repository:* [mdsabbirrajon75-code/super-brave](https://github.com/mdsabbirrajon75-code/super-brave)
-
-### For Developers
-
-- Start with the [Project README](https://github.com/mdsabbirrajon75-code/super-brave#readme).
-- Read the [Contributing Guide](https://github.com/mdsabbirrajon75-code/super-brave/blob/main/CONTRIBUTING.md).
-- Review the [Automated Build & Upstream Update Policy](https://github.com/mdsabbirrajon75-code/super-brave/blob/main/docs/AUTOMATED_BUILD_AND_UPSTREAM_UPDATE.md).
-- Check [Development Status](https://github.com/mdsabbirrajon75-code/super-brave/blob/main/DEVELOPMENT_STATUS.md) before assuming an APK or feature is ready.
-
-The intended workflow is cloud-only: developers should be able to trigger GitHub Actions without installing the large Android/Chromium build toolchain locally. Upstream versions are intended to be checked automatically, proposed through reviewed updates, and accepted only after compatibility tests.
-
-**Development status:** CI/preflight scaffolding exists, but the Brave—Termux integration and APK packaging stages are not yet complete. No verified APK is available yet. Contributions and technical review are welcome.
